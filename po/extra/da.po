@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-08 05:41+0000\n"
-"PO-Revision-Date: 2026-11-13 20:04+0000\n"
+"PO-Revision-Date: 2026-11-22 21:04+0000\n"
 "Last-Translator: CodeBeats <nicholai67@hotmail.com>\n"
 "Language-Team: Danish <https://l10n.elementaryos.org/projects/desktop/"
 "greeter-extra/da/>\n"
@@ -53,19 +53,19 @@ msgstr "Nye Funktioner:"
 
 #: data/greeter.metainfo.xml.in:109
 msgid "Add blurred wallpaper as background"
-msgstr ""
+msgstr "Tilføj sløret baggrundsbillede som baggrund"
 
 #: data/greeter.metainfo.xml.in:110
 msgid "Make Date and Time larger and bolder with softer shadows"
-msgstr ""
+msgstr "Gør dato og klokkeslæt større og mere fremhævede med blødere skygger"
 
 #: data/greeter.metainfo.xml.in:132
 msgid "Prevent a potential issue with dialogs that use portals"
-msgstr ""
+msgstr "Forebyg et potentielt problem med dialogbokse, der benytter portaler"
 
 #: data/greeter.metainfo.xml.in:133
 msgid "Fix potential issues with incorrect keyboard layout being set"
-msgstr ""
+msgstr "Løs potentielle problemer med forkert tastaturlayout sat"
 
 #: data/greeter.metainfo.xml.in:165
 msgid "Provide panel background color interface"
@@ -78,6 +78,7 @@ msgstr "Forbedringer:"
 #: data/greeter.metainfo.xml.in:178
 msgid "Fix a random issue where Greeter does not load correctly on boot"
 msgstr ""
+"Ret et tilfældigt problem, hvor Greeter ikke indlæses korrekt ved opstart"
 
 #~ msgid "Fix an issue with media keys"
 #~ msgstr "Løs et problem med medietaster"
