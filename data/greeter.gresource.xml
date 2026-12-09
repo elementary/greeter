@@ -5,5 +5,7 @@
   </gresource>
   <gresource prefix="/io/elementary/greeter/icons">
     <file alias="/symbolic/fingerprint.svg" compressed="true">fingerprint.svg</file>
+    <file alias="scalable/status/input-keyboard-capslock-symbolic.svg" compressed="true">input-keyboard-capslock-symbolic.svg</file>
+    <file alias="scalable/status/input-keyboard-numlock-symbolic.svg" compressed="true">input-keyboard-numlock-symbolic.svg</file>
   </gresource>
 </gresources>
