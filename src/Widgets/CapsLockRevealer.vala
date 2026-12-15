@@ -12,7 +12,7 @@ public class Greeter.CapsLockRevealer : Granite.Bin {
 
     construct {
         try {
-            desktop_integration = Bus.get_proxy_sync (BusType.SESSION , "org.pantheon.gala", "/org/pantheon/gala/DesktopInterface");
+            desktop_integration = Bus.get_proxy_sync (BusType.SESSION , "io.elementary.gala.DesktopIntegration", "/io/elementary/gala/DesktopIntegration");
             desktop_integration.caps_lock_state_changed.connect (() => update_visibility.begin ());
             desktop_integration.num_lock_state_changed.connect (() => update_visibility.begin ());
         } catch (Error e) {
