@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: pantheon-greeter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-08 05:41+0000\n"
-"PO-Revision-Date: 2026-11-06 14:04+0000\n"
+"PO-Revision-Date: 2026-12-19 22:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "greeter/hy/>\n"
@@ -34,7 +34,7 @@ msgstr "Չհաջողվեց մուտք գործել"
 
 #: src/MainWindow.vala:305
 msgid "Starting the session has failed."
-msgstr "Աշխատաշրջանը սկսել չհաջողվեց։"
+msgstr "Սեսիան սկսել չհաջողվեց։"
 
 #: src/MainWindow.vala:364
 msgid "Unable to Launch Initial Setup"
@@ -66,7 +66,7 @@ msgstr "Հաշիվն անջատված է"
 
 #: src/Cards/UserCard.vala:309
 msgid "Session cannot be changed while user is logged in"
-msgstr "Աշխատաշրջանը հնարավոր չէ փոխել, քանի դեռ օգտատերը մուտք է գործել"
+msgstr "Սեսիան հնարավոր չէ փոխել, քանի դեռ օգտատերը մուտք է գործել"
 
 #: src/Widgets/CapsLockRevealer.vala:50
 msgid "Caps Lock & Num Lock are on"
