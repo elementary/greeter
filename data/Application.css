@@ -47,10 +47,6 @@ window.background.initialized {
     100% { margin-left: 0; margin-right: 0;}
 }
 
-.rounded {
-    border-radius: 6px;
-}
-
 .shake {
     animation: shake 0.4s ease-in-out 1;
 }
@@ -69,56 +65,56 @@ check {
 }
 
 check.banana {
-    background-color: mix(@BANANA_500, @BANANA_700, 0.3);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@BANANA_500, @BANANA_700, 0.3), 0.7);
+    background-color: mix(var(--BANANA-500), var(--BANANA-700), 0.3);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--BANANA-500), var(--BANANA-700), 0.3), 0.7);
 }
 
 check.blueberry {
-    background-color: mix(@BLUEBERRY_300, @BLUEBERRY_500, 0.25);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@BLUEBERRY_300, @BLUEBERRY_500, 0.25), 0.7);
+    background-color: mix(var(--BLUEBERRY-300), var(--BLUEBERRY-500), 0.25);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--BLUEBERRY-300), var(--BLUEBERRY-500), 0.25), 0.7);
 }
 
 check.bubblegum {
-    background-color: mix(@BUBBLEGUM_300, @BUBBLEGUM_500, 0.25);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@BUBBLEGUM_300, @BUBBLEGUM_500, 0.25), 0.7);
+    background-color: mix(var(--BUBBLEGUM-300), var(--BUBBLEGUM-500), 0.25);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--BUBBLEGUM-300), var(--BUBBLEGUM-500), 0.25), 0.7);
 }
 
 check.cocoa {
-    background-color: @COCOA_300;
-    -gtk-icon-shadow: 0 1px 1px shade(@COCOA_300, 0.7);
+    background-color: var(--COCOA-300);
+    -gtk-icon-shadow: 0 1px 1px shade(var(--COCOA-300), 0.7);
 }
 
 check.grape {
-    background-color: mix(@GRAPE_300, @GRAPE_500, 0.5);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@GRAPE_300, @GRAPE_500, 0.5), 0.7);
+    background-color: mix(var(--GRAPE-300), var(--GRAPE-500), 0.5);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--GRAPE-300), var(--GRAPE-500), 0.5), 0.7);
 }
 
 check.latte {
-    background-color: mix(@LATTE_300, @LATTE_500, 0.25);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@LATTE_300, @LATTE_500, 0.25), 0.7);
+    background-color: mix(var(--LATTE-300), var(--LATTE-500), 0.25);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--LATTE-300), var(--LATTE-500), 0.25), 0.7);
 }
 
 check.lime {
-    background-color: mix(@LIME_300, @LIME_500, 0.25);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@LIME_300, @LIME_500, 0.25), 0.7);
+    background-color: mix(var(--LIME-300), var(--LIME-500), 0.25);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--LIME-300), var(--LIME-500), 0.25), 0.7);
 }
 
 check.mint {
-    background-color: mix(@MINT_300, @MINT_500, 0.75);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@MINT_300, @MINT_500, 0.75), 0.7);
+    background-color: mix(var(--MINT-300), var(--MINT-500), 0.75);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--MINT-300), var(--MINT-500), 0.75), 0.7);
 }
 
 check.orange {
-    background-color: mix(@ORANGE_300, @ORANGE_500, 0.5);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@ORANGE_300, @ORANGE_500, 0.5), 0.7);
+    background-color: mix(var(--ORANGE-300), var(--ORANGE-500), 0.5);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--ORANGE-300), var(--ORANGE-500), 0.5), 0.7);
 }
 
 check.slate {
-    background-color: @SLATE_100;
-    -gtk-icon-shadow: 0 1px 1px shade(@SLATE_100, 0.7);
+    background-color: var(--SLATE_100;
+    -gtk-icon-shadow: 0 1px 1px shade(var(--SLATE_100, 0.7);
 }
 
 check.strawberry {
-    background-color: mix(@STRAWBERRY_300, @STRAWBERRY_500, 0.25);
-    -gtk-icon-shadow: 0 1px 1px shade(mix(@STRAWBERRY_300, @STRAWBERRY_500, 0.25), 0.7);
+    background-color: mix(var(--STRAWBERRY-300), var(--STRAWBERRY-500), 0.25);
+    -gtk-icon-shadow: 0 1px 1px shade(mix(var(--STRAWBERRY-300), var(--STRAWBERRY-500), 0.25), 0.7);
 }
