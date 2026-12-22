@@ -16,7 +16,7 @@ public class Greeter.UserCard : Greeter.BaseCard {
     private Pantheon.AccountsService greeter_act;
     private Pantheon.SettingsDaemon.AccountsService settings_act;
 
-    private Gtk.Label username_label;
+    private Granite.HeaderLabel username_label;
     private Gtk.Revealer form_revealer;
     private Gtk.Stack login_stack;
     private Greeter.PasswordEntry password_entry;
@@ -34,14 +34,15 @@ public class Greeter.UserCard : Greeter.BaseCard {
     construct {
         need_password = true;
 
-        username_label = new Gtk.Label (user.real_name) {
+        username_label = new Granite.HeaderLabel (user.real_name) {
             hexpand = true,
             margin_top = 24,
             margin_bottom = 12,
             margin_start = 24,
             margin_end = 24,
+            xalign = 0.5f,
+            size = H2
         };
-        username_label.add_css_class (Granite.STYLE_CLASS_H2_LABEL);
 
         password_entry = new Greeter.PasswordEntry ();
         bind_property ("connecting", password_entry, "sensitive", INVERT_BOOLEAN);

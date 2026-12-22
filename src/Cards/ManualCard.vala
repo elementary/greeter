@@ -14,11 +14,12 @@ public class Greeter.ManualCard : Greeter.BaseCard {
             pixel_size = 64
         };
 
-        var label = new Gtk.Label (_("Manual Login")) {
+        var label = new Granite.HeaderLabel (_("Manual Login")) {
+            size = H2,
             hexpand = true,
-            margin_bottom = 16
+            margin_bottom = 16,
+            xalign = 0.5f
         };
-        label.add_css_class (Granite.STYLE_CLASS_H2_LABEL);
 
         username_entry = new Gtk.Entry () {
             hexpand = true,
