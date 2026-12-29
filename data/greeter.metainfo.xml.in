@@ -37,6 +37,24 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-28" urgency="medium">
+      <description>
+        <p>Minor updates:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/greeter/issues/864">add support for mutter 50 / libmutter-18</issue>
+        <issue url="https://github.com/elementary/initial-setup/issues/222">User is disabled after Initial Setup</issue>
+        <issue url="https://github.com/elementary/greeter/issues/871">Wayland compositor launcher</issue>
+        <issue url="https://github.com/elementary/greeter/issues/588">Port Greeter to GTK4</issue>
+        <issue url="https://github.com/elementary/greeter/issues/900">Username is grayed out after Initial Setup</issue>
+        <issue url="https://github.com/elementary/greeter/issues/904">Remove session dropdown altogether</issue>
+        <issue url="https://github.com/elementary/greeter/issues/907">Password entry is not focused by default</issue>
+      </issues>
+    </release>
+
     <release version="8.1.2" date="2026-01-06" urgency="medium">
       <description>
         <p>Minor updates:</p>
