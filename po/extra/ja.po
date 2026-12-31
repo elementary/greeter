@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-31 03:06+0000\n"
-"PO-Revision-Date: 2026-04-11 01:20+0000\n"
+"PO-Revision-Date: 2027-01-01 07:05+0000\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.elementaryos.org/projects/desktop/"
 "greeter-extra/ja/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/greeter.metainfo.xml.in:9
 msgid "Login & Lock Screen"
@@ -29,7 +29,7 @@ msgstr "お使いのデバイスのロックを解除したりログインした
 
 #: data/greeter.metainfo.xml.in:12
 msgid "Login and Lock Screen for elementary OS and Pantheon."
-msgstr ""
+msgstr "elementary OS と Pantheon 向けのログイン・ロック画面です。"
 
 #: data/greeter.metainfo.xml.in:34
 msgid "elementary, Inc."
