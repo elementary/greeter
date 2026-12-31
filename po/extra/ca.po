@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-31 03:06+0000\n"
-"PO-Revision-Date: 2026-03-30 08:58+0000\n"
+"PO-Revision-Date: 2027-01-01 07:05+0000\n"
 "Last-Translator: David M <rbndavid@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.elementaryos.org/projects/desktop/"
 "greeter-extra/ca/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/greeter.metainfo.xml.in:9
 msgid "Login & Lock Screen"
@@ -29,7 +29,7 @@ msgstr "Desbloquegeu o entreu al dispositiu"
 
 #: data/greeter.metainfo.xml.in:12
 msgid "Login and Lock Screen for elementary OS and Pantheon."
-msgstr ""
+msgstr "Pantalla d'inici de sessió i de blocatge per a elementary OS i Pantheon"
 
 #: data/greeter.metainfo.xml.in:34
 msgid "elementary, Inc."
