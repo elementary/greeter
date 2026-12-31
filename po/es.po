@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-greeter\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-08 05:41+0000\n"
+"POT-Creation-Date: 2026-12-31 03:06+0000\n"
 "PO-Revision-Date: 2025-09-14 18:55+0000\n"
 "Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/desktop/"
@@ -28,19 +28,19 @@ msgstr "Iniciar sesión como invitado"
 msgid "Manual Login…"
 msgstr "Inicio de sesión manual…"
 
-#: src/MainWindow.vala:304
+#: src/MainWindow.vala:285
 msgid "Unable to Log In"
 msgstr "No se pudo iniciar sesión"
 
-#: src/MainWindow.vala:305
+#: src/MainWindow.vala:286
 msgid "Starting the session has failed."
 msgstr "El inicio de la sesión ha fallado."
 
-#: src/MainWindow.vala:364
+#: src/MainWindow.vala:345
 msgid "Unable to Launch Initial Setup"
 msgstr "No se puede iniciar Configuración inicial"
 
-#: src/MainWindow.vala:369
+#: src/MainWindow.vala:350
 msgid ""
 "Initial Setup creates your first user. Without it, you will not be able to "
 "log in and may need to reinstall the OS."
@@ -70,15 +70,15 @@ msgstr ""
 "No se puede cambiar de sesión mientras exista un usuario con una sesión "
 "activa"
 
-#: src/Widgets/CapsLockRevealer.vala:50
+#: src/Widgets/CapsLockRevealer.vala:65
 msgid "Caps Lock & Num Lock are on"
 msgstr "Bloq Mayús y Bloq Num están activadas"
 
-#: src/Widgets/CapsLockRevealer.vala:52
+#: src/Widgets/CapsLockRevealer.vala:67
 msgid "Caps Lock is on"
 msgstr "Bloq Mayús está activada"
 
-#: src/Widgets/CapsLockRevealer.vala:54
+#: src/Widgets/CapsLockRevealer.vala:69
 msgid "Num Lock is on"
 msgstr "Bloq Num está activada"
 

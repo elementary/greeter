@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-greeter\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-08 05:41+0000\n"
+"POT-Creation-Date: 2026-12-31 03:06+0000\n"
 "PO-Revision-Date: 2023-05-18 21:06+0000\n"
 "Last-Translator: Ahmet Eren Tomurcuk <eren_tomurcuk@hotmail.com>\n"
 "Language-Team: Turkish <https://l10n.elementary.io/projects/desktop/greeter/"
@@ -28,19 +28,19 @@ msgstr "Konuk Olarak Oturum Aç"
 msgid "Manual Login…"
 msgstr "El İle Oturum Aç…"
 
-#: src/MainWindow.vala:304
+#: src/MainWindow.vala:285
 msgid "Unable to Log In"
 msgstr "Oturum Açılamıyor"
 
-#: src/MainWindow.vala:305
+#: src/MainWindow.vala:286
 msgid "Starting the session has failed."
 msgstr "Oturum başlatma başarısız oldu."
 
-#: src/MainWindow.vala:364
+#: src/MainWindow.vala:345
 msgid "Unable to Launch Initial Setup"
 msgstr "İlk Kurulum Başlatılamadı"
 
-#: src/MainWindow.vala:369
+#: src/MainWindow.vala:350
 msgid ""
 "Initial Setup creates your first user. Without it, you will not be able to "
 "log in and may need to reinstall the OS."
@@ -68,15 +68,15 @@ msgstr "Hesap devre dışı bırakıldı"
 msgid "Session cannot be changed while user is logged in"
 msgstr "Kullanıcı oturumu açıkken oturum değiştirilemez"
 
-#: src/Widgets/CapsLockRevealer.vala:50
+#: src/Widgets/CapsLockRevealer.vala:65
 msgid "Caps Lock & Num Lock are on"
 msgstr "Caps Lock ve Num Lock açık"
 
-#: src/Widgets/CapsLockRevealer.vala:52
+#: src/Widgets/CapsLockRevealer.vala:67
 msgid "Caps Lock is on"
 msgstr "Caps Lock açık"
 
-#: src/Widgets/CapsLockRevealer.vala:54
+#: src/Widgets/CapsLockRevealer.vala:69
 msgid "Num Lock is on"
 msgstr "Num Lock açık"
 

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-greeter\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-08 05:41+0000\n"
+"POT-Creation-Date: 2026-12-31 03:06+0000\n"
 "PO-Revision-Date: 2020-10-23 18:15+0000\n"
 "Last-Translator: Fabio Zaramella <fabiozaramella@hotmail.it>\n"
 "Language-Team: Italian <https://l10n.elementary.io/projects/desktop/greeter/"
@@ -28,19 +28,19 @@ msgstr "Accedi come ospite"
 msgid "Manual Login…"
 msgstr "Accesso manuale…"
 
-#: src/MainWindow.vala:304
+#: src/MainWindow.vala:285
 msgid "Unable to Log In"
 msgstr "Impossibile accedere"
 
-#: src/MainWindow.vala:305
+#: src/MainWindow.vala:286
 msgid "Starting the session has failed."
 msgstr "L'avvio della sessione non è riuscito."
 
-#: src/MainWindow.vala:364
+#: src/MainWindow.vala:345
 msgid "Unable to Launch Initial Setup"
 msgstr "Impossibile avviare la configurazione iniziale"
 
-#: src/MainWindow.vala:369
+#: src/MainWindow.vala:350
 msgid ""
 "Initial Setup creates your first user. Without it, you will not be able to "
 "log in and may need to reinstall the OS."
@@ -71,15 +71,15 @@ msgstr ""
 "La sessione non può essere cambiata mentre c'è un utente che ha effettuato "
 "l'accesso"
 
-#: src/Widgets/CapsLockRevealer.vala:50
+#: src/Widgets/CapsLockRevealer.vala:65
 msgid "Caps Lock & Num Lock are on"
 msgstr "Il blocco maiuscole e il blocco numeri sono attivi"
 
-#: src/Widgets/CapsLockRevealer.vala:52
+#: src/Widgets/CapsLockRevealer.vala:67
 msgid "Caps Lock is on"
 msgstr "Il blocco maiuscole è attivo"
 
-#: src/Widgets/CapsLockRevealer.vala:54
+#: src/Widgets/CapsLockRevealer.vala:69
 msgid "Num Lock is on"
 msgstr "Il blocco numeri è attivo"
 

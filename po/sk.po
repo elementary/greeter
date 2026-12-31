@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-greeter\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-08 05:41+0000\n"
+"POT-Creation-Date: 2026-12-31 03:06+0000\n"
 "PO-Revision-Date: 2024-10-05 19:16+0000\n"
 "Last-Translator: janko mrkvicka <6aby74rto@relay.firefox.com>\n"
 "Language-Team: Slovak <https://l10n.elementary.io/projects/desktop/greeter/"
@@ -29,19 +29,19 @@ msgstr "Prihlásiť sa ako hosť"
 msgid "Manual Login…"
 msgstr "Ručné prihlásenie…"
 
-#: src/MainWindow.vala:304
+#: src/MainWindow.vala:285
 msgid "Unable to Log In"
 msgstr "Nedarí sa prihlásiť"
 
-#: src/MainWindow.vala:305
+#: src/MainWindow.vala:286
 msgid "Starting the session has failed."
 msgstr "Spustenie relácie sa nepodarilo."
 
-#: src/MainWindow.vala:364
+#: src/MainWindow.vala:345
 msgid "Unable to Launch Initial Setup"
 msgstr "Nedarí sa spustiť Prvotné nastavenie"
 
-#: src/MainWindow.vala:369
+#: src/MainWindow.vala:350
 msgid ""
 "Initial Setup creates your first user. Without it, you will not be able to "
 "log in and may need to reinstall the OS."
@@ -69,15 +69,15 @@ msgstr "Účet zablokovaný"
 msgid "Session cannot be changed while user is logged in"
 msgstr "Relácia nemôže byť zmenená, pokiaľ je používateľ prihlásený"
 
-#: src/Widgets/CapsLockRevealer.vala:50
+#: src/Widgets/CapsLockRevealer.vala:65
 msgid "Caps Lock & Num Lock are on"
 msgstr "Caps Lock a Num Lock sú zapnuté"
 
-#: src/Widgets/CapsLockRevealer.vala:52
+#: src/Widgets/CapsLockRevealer.vala:67
 msgid "Caps Lock is on"
 msgstr "Caps Lock je zapnutý"
 
-#: src/Widgets/CapsLockRevealer.vala:54
+#: src/Widgets/CapsLockRevealer.vala:69
 msgid "Num Lock is on"
 msgstr "Num Lock je zapnutý"
 

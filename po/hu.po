@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-greeter\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-08 05:41+0000\n"
+"POT-Creation-Date: 2026-12-31 03:06+0000\n"
 "PO-Revision-Date: 2025-09-12 11:55+0000\n"
 "Last-Translator: TomiOhl <ohlslager.tom@gmail.com>\n"
 "Language-Team: Hungarian <https://l10n.elementaryos.org/projects/desktop/"
@@ -28,19 +28,19 @@ msgstr "Bejelentkezés vendégként"
 msgid "Manual Login…"
 msgstr "Kézi bejelentkezés…"
 
-#: src/MainWindow.vala:304
+#: src/MainWindow.vala:285
 msgid "Unable to Log In"
 msgstr "Sikertelen bejelentkezés"
 
-#: src/MainWindow.vala:305
+#: src/MainWindow.vala:286
 msgid "Starting the session has failed."
 msgstr "A munkamenet indítása sikertelen."
 
-#: src/MainWindow.vala:364
+#: src/MainWindow.vala:345
 msgid "Unable to Launch Initial Setup"
 msgstr "Nem lehet elindítani a Kezdeti beállításokat"
 
-#: src/MainWindow.vala:369
+#: src/MainWindow.vala:350
 msgid ""
 "Initial Setup creates your first user. Without it, you will not be able to "
 "log in and may need to reinstall the OS."
@@ -68,15 +68,15 @@ msgstr "Fiók letiltva"
 msgid "Session cannot be changed while user is logged in"
 msgstr "A munkamenet nem változtatható meg, míg a felhasználó be van lépve"
 
-#: src/Widgets/CapsLockRevealer.vala:50
+#: src/Widgets/CapsLockRevealer.vala:65
 msgid "Caps Lock & Num Lock are on"
 msgstr "A Caps Lock és a Num Lock be vannak kapcsolva"
 
-#: src/Widgets/CapsLockRevealer.vala:52
+#: src/Widgets/CapsLockRevealer.vala:67
 msgid "Caps Lock is on"
 msgstr "Caps Lock bekapcsolva"
 
-#: src/Widgets/CapsLockRevealer.vala:54
+#: src/Widgets/CapsLockRevealer.vala:69
 msgid "Num Lock is on"
 msgstr "Num Lock bekapcsolva"
 
