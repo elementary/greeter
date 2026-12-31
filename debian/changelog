@@ -2,31 +2,31 @@ io.elementary.greeter (8.1.2) jammy; urgency=medium
 
   * Release 8.1.2 (#853)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 06 Jan 2026 23:30:25 +0000
+ -- elementary <builds@elementary.io>  Tue, 06 Jan 2026 23:30:25 +0000
 
 io.elementary.greeter (8.1.1) jammy; urgency=medium
 
   * Release 8.1.1 (#845)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 25 Nov 2025 18:44:04 +0000
+ -- elementary <builds@elementary.io>  Tue, 25 Nov 2025 18:44:04 +0000
 
 io.elementary.greeter (8.1.0) jammy; urgency=medium
 
   * Release 8.1.0 (#817)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 03 Oct 2025 20:15:08 +0000
+ -- elementary <builds@elementary.io>  Fri, 03 Oct 2025 20:15:08 +0000
 
 io.elementary.greeter (8.0.1) jammy; urgency=medium
 
   * Release 8.0.1 (#783)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 12 Feb 2025 17:10:29 +0000
+ -- elementary <builds@elementary.io>  Wed, 12 Feb 2025 17:10:29 +0000
 
 io.elementary.greeter (8.0.0) jammy; urgency=medium
 
   * Release 8.0.0 (#731)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 16 Sep 2024 14:52:42 +0000
+ -- elementary <builds@elementary.io>  Mon, 16 Sep 2024 14:52:42 +0000
 
 io.elementary.greeter (7.0.0) jammy; urgency=medium
 
@@ -38,37 +38,37 @@ io.elementary.greeter (6.1.1) bionic; urgency=medium
 
   * Release 6.1.1 (#626)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 15 Nov 2022 19:22:25 +0000
+ -- elementary <builds@elementary.io>  Tue, 15 Nov 2022 19:22:25 +0000
 
 io.elementary.greeter (6.1.0) bionic; urgency=medium
 
   * Release 6.1.0 (#608)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 10 May 2022 16:53:57 +0000
+ -- elementary <builds@elementary.io>  Tue, 10 May 2022 16:53:57 +0000
 
 io.elementary.greeter (6.0.2) bionic; urgency=medium
 
   * Release 6.0.2 (#599)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 28 Feb 2022 16:21:29 +0000
+ -- elementary <builds@elementary.io>  Mon, 28 Feb 2022 16:21:29 +0000
 
 io.elementary.greeter (6.0.1) bionic; urgency=medium
 
   * Release 6.0.1 (#567)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 22 Sep 2021 20:54:00 +0000
+ -- elementary <builds@elementary.io>  Wed, 22 Sep 2021 20:54:00 +0000
 
 io.elementary.greeter (6.0.0) bionic; urgency=medium
 
   * Release 6.0.0 (#543)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 14 Jul 2021 19:42:44 +0000
+ -- elementary <builds@elementary.io>  Wed, 14 Jul 2021 19:42:44 +0000
 
 io.elementary.greeter (5.0.4) bionic; urgency=medium
 
   * Release 5.0.4 (#441)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 28 May 2020 18:49:45 +0000
+ -- elementary <builds@elementary.io>  Thu, 28 May 2020 18:49:45 +0000
 
 io.elementary.greeter (5.0.3) bionic; urgency=medium
 
