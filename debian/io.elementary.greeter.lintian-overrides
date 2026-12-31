@@ -1,2 +1,3 @@
 # not really used directly by users (copied from lightdm-gtk-greeter)
 no-manual-page [usr/sbin/io.elementary.greeter]
+no-manual-page [usr/sbin/io.elementary.greeter-session-manager]
