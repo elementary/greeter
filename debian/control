@@ -30,7 +30,8 @@ Depends: io.elementary.settings-daemon (>=8.4.0),
          lightdm,
          ${misc:Depends},
          ${shlibs:Depends}
-Replaces: pantheon-greeter
+Breaks: pantheon-greeter (<< 6.0.0~)
+Replaces: pantheon-greeter (<< 6.0.0~)
 Recommends: elementary-default-settings (>= 5.2)
 Provides: lightdm-greeter
 Description: Pantheon Login Screen
